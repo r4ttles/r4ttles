@@ -1,16 +1,21 @@
-## Hi there 👋
+# r4ttles
 
-<!--
-**r4ttles/r4ttles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+r4ttles@github:~$ whoami
+```
 
-Here are some ideas to get you started:
+somewhere between curiosity and refusal.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+i like knowing what happens beneath the interface.  
+pulling systems apart. questioning defaults. removing unnecessary trust.
+
+privacy should not be a luxury.  
+ownership should mean ownership.  
+technology should serve the person using it.
+
+this is where i leave the things i build, break, learn, and occasionally resurrect.
+
+```text
+$ trust nothing you haven't verified.
+_
+```
